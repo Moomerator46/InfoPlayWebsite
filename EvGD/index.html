@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>InfoPlay</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 0;
+            }
+
+            .header {
+                padding: 80px;
+                text-align: center;
+                background: #ffa41b;
+                color: white;
+            }
+
+            .header h1 {
+                font-size: 40px;
+            }
+
+            .navbar {
+                overflow: hidden;
+                background-color: #333;
+            }
+
+            .navbar a {
+                float: left;
+                display: block;
+                color: white;
+                text-align: center;
+                padding: 14px 20px;
+                text-decoration: none;
+            }
+
+            .navbar a.right {
+                float: right;
+            }
+
+            .navbar a:hover {
+                background-color: #ddd;
+                color: black;
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            .row {
+                display: flex;
+                flex-wrap: wrap;
+            }
+
+            .side {
+                flex: 30%;
+                background-color: #f1f1f1;
+                padding: 20px;
+            }
+
+            .main {
+                flex: 70%;
+                background-color: white;
+                padding: 20px;
+            }
+
+            @media screen and (max-width: 700px) {
+                .row {
+                    flex-direction: column;
+                }
+            }
+
+            @media screen and (max-width: 400px) {
+                .navbar a {
+                    float: none;
+                    width: 100%;
+                }
+            }
+
+            .footer {
+                padding: 20px;
+                text-align: center;
+                background: #ddd;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>InfoPlay</h1>
+        </div>
+        <div class="navbar">
+            <a href="#">Home</a>
+            <a href="https://www.moomerator.com/services/">InfoPlay Services</a>
+            <a href="https://www.moomerator.com/team/" class="right">About Us</a>
+        </div>
+        <div class="row">
+            <div class="side">
+                <h1>Available Games, Demos, and Prototypes</h1>
+                <p>We have a variety of games to play or test, that are all completely
+                    free to play! Such as...
+                </p>
+                <a href="https://moomerator.itch.io/ccu/">C.C.U (Coin Collector Unit) [DEMO]</a>
+                <br>
+                <br>
+                <a href="https://moomerator.itch.io/skyhigh/">SkyHigh [DEMO]</a>
+                <br>
+                <br>
+                <a href="https://moomerator.itch.io/fragment/">Fragment [PROTOTYPE]</a>
+                <br>
+                <br>
+                <br>
+                <h2>C.C.U (Coin Collector Unit)</h2>
+                <h3>Release Date: TBA (2027-2029)</h3>
+                <h3>Status: In Development</h3>
+                <p>C.C.U is a game created in the HTML5 Game Engine, <a href="https://www.playcanvas.com/">Playcanvas</a>,
+                that started production on October 15, 2025. In C.C.U, you are a cube-shaped android designed
+                to collect data scattered across the planet, but first, you must be tested to make sure you can function.
+                The game was originally supposed to release on April 18, 2026, but then got delayed to December 4, 2026, 
+                and then got delayed for the final time with no definite release date at the current moment.</p>
+                <br>
+                <h2>SkyHigh</h2>
+                <h3>Release Date: TBA</h3>
+                <h3>Status: On Hold (possibly will be cancelled soon)</h3>
+                <p>SkyHigh is a 3D First Person Rising Platformer created in Godot, and started production on 
+                    January 14, 2026. In SkyHigh, you must jump on platforms that rise up into space, and find
+                    new dimensions that wasn't supposed to be seen by a human eye.
+                </p>
+                <br>
+                <h2>Fragment</h2>
+                <h3>Release Date: TBA</h3>
+                <h3>Status: In Development</h3>
+                <p>Fragment is a 3D pseudo-open world tycoon made in Godot where you are a part of a 
+                    species that was rumored to have caused a great tragedy centuries ago that led
+                    to the extinction of human beings as a whole, and you must uncover what was done.
+                    The gameplay consists of collecting Diamonds to sell which earns you money, and you use
+                    that money to buy hidden generators and magical powers that was sealed away by the humans
+                    with a paywall using various resources which you find along the way.
+                </p>
+            </div>
+            <div class="main">
+                <h2>Recent Updates</h2>
+                <br>
+                <h1>InfoPlay Website V4 Released</h1>
+                <h3>Date published: December 31, 2026</h3>
+                <p>
+                    After many delays, the website has finally been updated.
+                    This new update brings new features that improves the website.
+                    The InfoPlay Services is not yet ready for release. See the
+                    "InfoPlay Services" section for more.
+                </p>
+                <br>
+                <h1>Fragment Prototype RELEASED!</h1>
+                <h3>Date published: December 23, 2026</h3>
+                <p>After 7 months of development, we have finally released the
+                    Fragment Prototype! It is the biggest update yet, including 
+                    an actual end with credits!
+                </p>
+                <h3>Changelog:</h3>
+                <p>New Upgrades</p>
+                <p>Revamped Main Menu</p>
+                <p>Added Main Menu music</p>
+                <p>Added Credits</p>
+                <p>Added Credits music</p>
+                <br>
+                <h1>C.C.U Delayed, again...</h1>
+                <h3>Date published: December 1, 2026</h3>
+                <p>C.C.U has been delayed for the second time. Unlike last time, we are not going
+                    to be giving ourselves a definite date until the game is nearing the end of it's final
+                    phase of development. Our guess on when it could possibly release is sometime between next year 
+                    to 2029. We will be working hard on trying to get this finished as soon as possible.
+                    We are sorry for any inconveniences this may have caused.
+                </p>
+                <br>
+                <p style="display: flex; justify-content: center; padding-top: 400px;">You're all caught up! :)</p>
+            </div>
+        </div>
+        <div class="footer">
+            <p>InfoPlay 2026</p>
+        </div>
+    </body>
+</html>
